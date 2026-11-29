@@ -13,6 +13,7 @@ podman run \
 	--init \
 	-e 'CONTAINER_NAME=sandbox' \
 	-e "CONTAINER_HOST_HOSTNAME=$(hostname -s)" \
+	-e "GOPATH=${HOME}/ai/src/go:${GOPATH}" \
 	-e "HOME=${HOME}" \
 	-e "JK_SBCTR=true" \
 	-e "TERM=${TERM}" \
