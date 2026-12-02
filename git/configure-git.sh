@@ -8,9 +8,6 @@ gcg color.ui 'auto'
 gcg user.name 'John Koelndorfer'
 gcg push.default 'simple'
 
-# Use personal e-mail for the dotfiles repository.
-git config user.email 'john@johnk.io'
-
 gcg alias.current-branch 'rev-parse --abbrev-ref HEAD'
 gcg alias.default-branch "!~/dotfiles/git/default-branch"
 gcg alias.delete-branch "!~/dotfiles/git/delete-branch"
