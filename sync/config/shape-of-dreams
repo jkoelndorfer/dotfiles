@@ -1,0 +1,5 @@
+STEAM_APPID='2444750'
+SYNC_DIR='game-saves/shape-of-dreams'
+
+symlink save "$(proton_steamuser_home)/AppData/LocalLow/Lizard Smoothie/Shape of Dreams/QuickSave"
+# vim: ft=sh
