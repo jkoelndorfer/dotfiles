@@ -4,9 +4,6 @@ function gcg() {
 	git config --global "$@"
 }
 
-# Always start from a clean configuration.
-rm -f "${HOME}/.gitconfig"
-
 gcg color.ui 'auto'
 gcg user.name 'John Koelndorfer'
 gcg push.default 'simple'
